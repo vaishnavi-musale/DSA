@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/vaishnavi-musale/DSA/tree/master/0001-two-sum) |
 | [0283-move-zeroes](https://github.com/vaishnavi-musale/DSA/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/vaishnavi-musale/DSA/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/vaishnavi-musale/DSA/tree/master/0374-guess-number-higher-or-lower) |
+| [0704-binary-search](https://github.com/vaishnavi-musale/DSA/tree/master/0704-binary-search) |
 ## Interactive
 |  |
 | ------- |
