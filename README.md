@@ -51,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0796-rotate-string](https://github.com/vaishnavi-musale/DSA/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vaishnavi-musale/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/vaishnavi-musale/DSA/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
