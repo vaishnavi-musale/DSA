@@ -3,6 +3,10 @@ class Solution {
         if(s.length() != goal.length()){
             return false;
         }
-        return (s+s).contains(goal);
+        s = s + s;
+        if(s.contains(goal)){
+            return true;
+        }
+        return false;
     }
 }
