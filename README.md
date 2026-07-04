@@ -39,8 +39,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [0796-rotate-string](https://github.com/vaishnavi-musale/DSA/tree/master/0796-rotate-string) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/vaishnavi-musale/DSA/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
