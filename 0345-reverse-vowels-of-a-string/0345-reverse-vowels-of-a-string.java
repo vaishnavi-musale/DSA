@@ -21,11 +21,7 @@ class Solution {
                 j--;
             }
         }
-        String ans = "";
-        for(int k = 0; k < arr.length; k++){
-            ans = ans + arr[k];
-        }
-        return ans;
+        return new String(arr);
 
         
     }
