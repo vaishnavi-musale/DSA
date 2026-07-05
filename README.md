@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [0709-to-lower-case](https://github.com/vaishnavi-musale/DSA/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/vaishnavi-musale/DSA/tree/master/0796-rotate-string) |
 | [2129-capitalize-the-title](https://github.com/vaishnavi-musale/DSA/tree/master/2129-capitalize-the-title) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vaishnavi-musale/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
