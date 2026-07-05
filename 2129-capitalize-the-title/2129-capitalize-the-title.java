@@ -11,10 +11,10 @@ class Solution {
                 arr[i] = Character.toUpperCase(str.charAt(0)) + str.substring(1, str.length());
             }
         }
-        String ans = "";
+        StringBuilder sb = new StringBuilder();
         for(int i = 0; i < arr.length; i++){
-            ans = ans + arr[i] + " ";
+            sb.append(arr[i]).append(" ");
         }
-        return ans.trim();
+        return sb.toString().trim();
     }
 }
