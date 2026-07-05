@@ -15,12 +15,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vaishnavi-musale/DSA/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/vaishnavi-musale/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/vaishnavi-musale/DSA/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 ## Binary Search
@@ -55,4 +57,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/vaishnavi-musale/DSA/tree/master/0009-palindrome-number) |
+| [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
