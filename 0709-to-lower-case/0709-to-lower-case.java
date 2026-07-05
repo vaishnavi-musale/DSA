@@ -1,15 +1,15 @@
 class Solution {
     public String toLowerCase(String s) {
-        String ans = "";
+        StringBuilder sb = new StringBuilder();
         for(int i = 0; i < s.length(); i++){
             char ch = s.charAt(i);
             if(ch >= 'A' && ch <= 'Z'){
-               ans = ans + (char)(ch + 32);
+                sb.append((char)(ch + 32));
             }
             else{
-                ans = ans + s.charAt(i);
+                sb.append(s.charAt(i));
             }
         }
-        return ans;
+        return sb.toString();
     }
 }
