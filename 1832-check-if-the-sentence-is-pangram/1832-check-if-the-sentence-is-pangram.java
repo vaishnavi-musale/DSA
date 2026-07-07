@@ -6,9 +6,6 @@ class Solution {
             char ch = sentence.charAt(i);
             set.add(ch);
         }
-        if(set.size() == 26){
-            return true;
-        }
-        return false;
+        return set.size() == 26;
     }
 }
