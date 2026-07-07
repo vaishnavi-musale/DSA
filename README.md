@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vaishnavi-musale/DSA/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
+| [0771-jewels-and-stones](https://github.com/vaishnavi-musale/DSA/tree/master/0771-jewels-and-stones) |
 | [1748-sum-of-unique-elements](https://github.com/vaishnavi-musale/DSA/tree/master/1748-sum-of-unique-elements) |
 | [2351-first-letter-to-appear-twice](https://github.com/vaishnavi-musale/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/vaishnavi-musale/DSA/tree/master/2404-most-frequent-even-element) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0709-to-lower-case](https://github.com/vaishnavi-musale/DSA/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/vaishnavi-musale/DSA/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/vaishnavi-musale/DSA/tree/master/0796-rotate-string) |
 | [2129-capitalize-the-title](https://github.com/vaishnavi-musale/DSA/tree/master/2129-capitalize-the-title) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vaishnavi-musale/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
