@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/vaishnavi-musale/DSA/tree/master/1748-sum-of-unique-elements) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vaishnavi-musale/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2404-most-frequent-even-element](https://github.com/vaishnavi-musale/DSA/tree/master/2404-most-frequent-even-element) |
+| [2418-sort-the-people](https://github.com/vaishnavi-musale/DSA/tree/master/2418-sort-the-people) |
 ## Hash Table
 |  |
 | ------- |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
 | [1748-sum-of-unique-elements](https://github.com/vaishnavi-musale/DSA/tree/master/1748-sum-of-unique-elements) |
 | [2404-most-frequent-even-element](https://github.com/vaishnavi-musale/DSA/tree/master/2404-most-frequent-even-element) |
+| [2418-sort-the-people](https://github.com/vaishnavi-musale/DSA/tree/master/2418-sort-the-people) |
 ## Two Pointers
 |  |
 | ------- |
@@ -52,11 +54,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/vaishnavi-musale/DSA/tree/master/0796-rotate-string) |
 | [2129-capitalize-the-title](https://github.com/vaishnavi-musale/DSA/tree/master/2129-capitalize-the-title) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vaishnavi-musale/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2418-sort-the-people](https://github.com/vaishnavi-musale/DSA/tree/master/2418-sort-the-people) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vaishnavi-musale/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
+| [2418-sort-the-people](https://github.com/vaishnavi-musale/DSA/tree/master/2418-sort-the-people) |
 ## String Matching
 |  |
 | ------- |
