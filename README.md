@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/vaishnavi-musale/DSA/tree/master/0283-move-zeroes) |
+| [0344-reverse-string](https://github.com/vaishnavi-musale/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vaishnavi-musale/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/vaishnavi-musale/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/vaishnavi-musale/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0709-to-lower-case](https://github.com/vaishnavi-musale/DSA/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/vaishnavi-musale/DSA/tree/master/0771-jewels-and-stones) |
