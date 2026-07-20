@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vaishnavi-musale/DSA/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/vaishnavi-musale/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/vaishnavi-musale/DSA/tree/master/0035-search-insert-position) |
+| [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/vaishnavi-musale/DSA/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/vaishnavi-musale/DSA/tree/master/0704-binary-search) |
 | [1748-sum-of-unique-elements](https://github.com/vaishnavi-musale/DSA/tree/master/1748-sum-of-unique-elements) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/vaishnavi-musale/DSA/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/vaishnavi-musale/DSA/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/vaishnavi-musale/DSA/tree/master/0509-fibonacci-number) |
 ## Counting
 |  |
@@ -106,4 +108,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/vaishnavi-musale/DSA/tree/master/0509-fibonacci-number) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
