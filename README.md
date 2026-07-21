@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/vaishnavi-musale/DSA/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/vaishnavi-musale/DSA/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/vaishnavi-musale/DSA/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/vaishnavi-musale/DSA/tree/master/0509-fibonacci-number) |
 | [1492-the-kth-factor-of-n](https://github.com/vaishnavi-musale/DSA/tree/master/1492-the-kth-factor-of-n) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/vaishnavi-musale/DSA/tree/master/0231-power-of-two) |
 | [2351-first-letter-to-appear-twice](https://github.com/vaishnavi-musale/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Dynamic Programming
 |  |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/vaishnavi-musale/DSA/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/vaishnavi-musale/DSA/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/vaishnavi-musale/DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
