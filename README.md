@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/vaishnavi-musale/DSA/tree/master/0509-fibonacci-number) |
+| [1492-the-kth-factor-of-n](https://github.com/vaishnavi-musale/DSA/tree/master/1492-the-kth-factor-of-n) |
 ## Counting
 |  |
 | ------- |
@@ -116,4 +117,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
+| [1492-the-kth-factor-of-n](https://github.com/vaishnavi-musale/DSA/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
