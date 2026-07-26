@@ -5,7 +5,7 @@ class Solution {
         for(int i = 0; i < nums.length; i++){
             if(nums[i] != 0) count++;
             else{
-                if(count >= maxCount){
+                if(count > maxCount){
                     maxCount = count;
                 }
                 count = 0;
