@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/vaishnavi-musale/DSA/tree/master/0704-binary-search) |
 | [0905-sort-array-by-parity](https://github.com/vaishnavi-musale/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/vaishnavi-musale/DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [0941-valid-mountain-array](https://github.com/vaishnavi-musale/DSA/tree/master/0941-valid-mountain-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/vaishnavi-musale/DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1748-sum-of-unique-elements](https://github.com/vaishnavi-musale/DSA/tree/master/1748-sum-of-unique-elements) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vaishnavi-musale/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
