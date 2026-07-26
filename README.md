@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/vaishnavi-musale/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/vaishnavi-musale/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0941-valid-mountain-array](https://github.com/vaishnavi-musale/DSA/tree/master/0941-valid-mountain-array) |
+| [1089-duplicate-zeros](https://github.com/vaishnavi-musale/DSA/tree/master/1089-duplicate-zeros) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/vaishnavi-musale/DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1748-sum-of-unique-elements](https://github.com/vaishnavi-musale/DSA/tree/master/1748-sum-of-unique-elements) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vaishnavi-musale/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0905-sort-array-by-parity](https://github.com/vaishnavi-musale/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/vaishnavi-musale/DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [1089-duplicate-zeros](https://github.com/vaishnavi-musale/DSA/tree/master/1089-duplicate-zeros) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vaishnavi-musale/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
