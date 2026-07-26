@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vaishnavi-musale/DSA/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/vaishnavi-musale/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/vaishnavi-musale/DSA/tree/master/0035-search-insert-position) |
+| [0088-merge-sorted-array](https://github.com/vaishnavi-musale/DSA/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/vaishnavi-musale/DSA/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/vaishnavi-musale/DSA/tree/master/0704-binary-search) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/vaishnavi-musale/DSA/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/vaishnavi-musale/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/vaishnavi-musale/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/vaishnavi-musale/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/vaishnavi-musale/DSA/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/vaishnavi-musale/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/vaishnavi-musale/DSA/tree/master/0922-sort-array-by-parity-ii) |
