@@ -6,7 +6,6 @@ class Solution {
             sum += nums[i];
             max = Math.max(sum, max);
             if(sum < 0) sum = 0;
-            if(nums.length == 1) return nums[i];
         }
         return max;
     }
