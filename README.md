@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/vaishnavi-musale/DSA/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/vaishnavi-musale/DSA/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
+| [0238-product-of-array-except-self](https://github.com/vaishnavi-musale/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/vaishnavi-musale/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/vaishnavi-musale/DSA/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/vaishnavi-musale/DSA/tree/master/0704-binary-search) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/vaishnavi-musale/DSA/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/vaishnavi-musale/DSA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/vaishnavi-musale/DSA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
