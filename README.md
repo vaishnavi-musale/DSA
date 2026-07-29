@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vaishnavi-musale/DSA/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/vaishnavi-musale/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/vaishnavi-musale/DSA/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/vaishnavi-musale/DSA/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/vaishnavi-musale/DSA/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/vaishnavi-musale/DSA/tree/master/0238-product-of-array-except-self) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vaishnavi-musale/DSA/tree/master/0053-maximum-subarray) |
 | [0509-fibonacci-number](https://github.com/vaishnavi-musale/DSA/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -146,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/vaishnavi-musale/DSA/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/vaishnavi-musale/DSA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/vaishnavi-musale/DSA/tree/master/1480-running-sum-of-1d-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/vaishnavi-musale/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
