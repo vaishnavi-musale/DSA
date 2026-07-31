@@ -7,7 +7,7 @@ class Solution {
             nums[i] = sum;
             max = Math.max(sum, max);
             if(sum < 0) sum = 0;
-            if(nums.length == 1) max = nums[0];
+            if(nums.length == 1) return nums[i];
         }
         return max;
     }
