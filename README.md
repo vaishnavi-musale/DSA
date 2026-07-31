@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/vaishnavi-musale/DSA/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/vaishnavi-musale/DSA/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/vaishnavi-musale/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/vaishnavi-musale/DSA/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/vaishnavi-musale/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/vaishnavi-musale/DSA/tree/master/0283-move-zeroes) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vaishnavi-musale/DSA/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/vaishnavi-musale/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
 | [0771-jewels-and-stones](https://github.com/vaishnavi-musale/DSA/tree/master/0771-jewels-and-stones) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/vaishnavi-musale/DSA/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/vaishnavi-musale/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/vaishnavi-musale/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/vaishnavi-musale/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/vaishnavi-musale/DSA/tree/master/0922-sort-array-by-parity-ii) |
@@ -113,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vaishnavi-musale/DSA/tree/master/0169-majority-element) |
 | [1748-sum-of-unique-elements](https://github.com/vaishnavi-musale/DSA/tree/master/1748-sum-of-unique-elements) |
 | [2351-first-letter-to-appear-twice](https://github.com/vaishnavi-musale/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/vaishnavi-musale/DSA/tree/master/2404-most-frequent-even-element) |
@@ -155,4 +159,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vaishnavi-musale/DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/vaishnavi-musale/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
