@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/vaishnavi-musale/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2404-most-frequent-even-element](https://github.com/vaishnavi-musale/DSA/tree/master/2404-most-frequent-even-element) |
 | [2418-sort-the-people](https://github.com/vaishnavi-musale/DSA/tree/master/2418-sort-the-people) |
+| [3925-concatenate-array-with-reverse](https://github.com/vaishnavi-musale/DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
@@ -171,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vaishnavi-musale/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Simulation
+|  |
+| ------- |
+| [3925-concatenate-array-with-reverse](https://github.com/vaishnavi-musale/DSA/tree/master/3925-concatenate-array-with-reverse) |
 <!---LeetCode Topics End-->
