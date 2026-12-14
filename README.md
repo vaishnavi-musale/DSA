@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/vaishnavi-musale/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/vaishnavi-musale/DSA/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/vaishnavi-musale/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vaishnavi-musale/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/vaishnavi-musale/DSA/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/vaishnavi-musale/DSA/tree/master/0704-binary-search) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/vaishnavi-musale/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/vaishnavi-musale/DSA/tree/master/0268-missing-number) |
 | [0771-jewels-and-stones](https://github.com/vaishnavi-musale/DSA/tree/master/0771-jewels-and-stones) |
 | [1748-sum-of-unique-elements](https://github.com/vaishnavi-musale/DSA/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/vaishnavi-musale/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/vaishnavi-musale/DSA/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/vaishnavi-musale/DSA/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/vaishnavi-musale/DSA/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/vaishnavi-musale/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/vaishnavi-musale/DSA/tree/master/0704-binary-search) |
@@ -101,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/vaishnavi-musale/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/vaishnavi-musale/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/vaishnavi-musale/DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/vaishnavi-musale/DSA/tree/master/0268-missing-number) |
 | [0905-sort-array-by-parity](https://github.com/vaishnavi-musale/DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/vaishnavi-musale/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [2418-sort-the-people](https://github.com/vaishnavi-musale/DSA/tree/master/2418-sort-the-people) |
@@ -118,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/vaishnavi-musale/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/vaishnavi-musale/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/vaishnavi-musale/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/vaishnavi-musale/DSA/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/vaishnavi-musale/DSA/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/vaishnavi-musale/DSA/tree/master/0509-fibonacci-number) |
 | [1492-the-kth-factor-of-n](https://github.com/vaishnavi-musale/DSA/tree/master/1492-the-kth-factor-of-n) |
@@ -132,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/vaishnavi-musale/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/vaishnavi-musale/DSA/tree/master/0268-missing-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/vaishnavi-musale/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Dynamic Programming
 |  |
