@@ -9,24 +9,17 @@
 
 public class Solution extends GuessGame {
     public int guessNumber(int n) {
-        int low = 1;
-        int high = n;
-        int mid;
-        int res = 0;
-
-        while(low <= high){
-            mid = low + (high - low) / 2;
-            res = guess(mid);
-            if (res == 0){
-                return mid;
-            }
-            else if (res == -1){
-                high = mid - 1;
-            }
-            else {
-                low = mid + 1;
-            }
+        int f = 1;
+        int l = n;
+        int result = 0;
+        while(f <= l){
+            int mid = f + (l - f) / 2;
+            result = guess(mid);
+            if(result == 0) return mid;
+            else if(result == -1) l = mid - 1;
+            else f = mid + 1;
         }
         return -1;
+        
     }
 }
